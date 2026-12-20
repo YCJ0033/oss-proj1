@@ -45,7 +45,7 @@ SCORE_PER_ENEMY = 10
 # 회복 아이템
 HEAL_DROP_CHANCE = 0.2  # 적 처치 시 회복 아이템 생성 확률 20%
 HEAL_ITEM_SPEED = 3     # 회복 아이템 이동 속도
-MAX_LIVES = 5           # 플레이어 최대 생명
+MAX_LIVES = 3  # 플레이어 최대 생명 (게임 밸런스 조정)
 
 # 색 (R, G, B) / 반투명 막 (R, G, B, 투명도)
 WHITE = (255, 255, 255)
